@@ -194,7 +194,7 @@ export default function Hero() {
             }}
           >
             <img
-              src="/images/profile.jpg"
+              src="/images/profile.png"
               alt="Mark Troylan B. Goyal"
               className="hero-portrait-img h-full w-full object-cover object-top"
             />
